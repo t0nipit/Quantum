@@ -1,0 +1,25 @@
+{
+  "name": "sura/quantum",
+  "description": "quantum",
+  "minimum-stability": "dev",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "semyon492"
+    }
+  ],
+  "require": {
+    "php": "^8.4 || ^8.5",
+    "psr/container": "^2.0",
+    "psr/log": "^3.0"
+  },
+  "autoload": {
+    "files": [
+      "src/functions.php"
+    ],
+    "psr-4": {
+      "Quantum\\": "src/",
+      "App\\": "App/"
+    }
+  }
+}
